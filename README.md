@@ -1,6 +1,6 @@
 <!-- Bilingue FR / EN -->
 
-# ai-jobhunt-concierge
+# job-kit-forge
 
 > A multi-agent, fan-out pipeline that turns a candidate profile into a complete, per-role application kit — CV, cover letter, company deep-research, interview prep — with an adversarial fact-check pass before anything ships.
 >
