@@ -1,0 +1,5 @@
+[
+  {"slug":"acme-fin",   "company":"Acme Fintech",   "title":"Head of CRM",              "url":"https://example.com/acme/head-of-crm"},
+  {"slug":"nova-shop",  "company":"Nova Commerce",   "title":"Head of Growth",           "url":"https://example.com/nova/head-of-growth"},
+  {"slug":"voya-travel","company":"Voya Travel",     "title":"Director of Partnerships", "url":"https://example.com/voya/partnerships"}
+]

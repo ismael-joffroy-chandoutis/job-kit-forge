@@ -1,0 +1,9 @@
+# generated / private working files
+kit.html
+pkg-*.md
+research-*.md
+readiness-*.md
+roles.json
+*.pdf
+*.docx
+.DS_Store

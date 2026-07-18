@@ -1,0 +1,13 @@
+{
+  "name": "Alex Martin",
+  "headline": "Head of Growth & Partnerships — Digital Marketing",
+  "years": "15+",
+  "skills": ["acquisition", "CRM / retention", "partnerships", "paid media", "data & analytics"],
+  "sectors_history": ["travel", "media agency", "e-commerce", "online banking"],
+  "location": "Paris area",
+  "targets": {
+    "roles": ["Head of Growth", "Head of CRM", "Director of Partnerships"],
+    "sectors": ["e-commerce", "fintech", "retail", "marketplaces", "consumer"],
+    "avoid": ["pure tech/streaming without a sector bridge"]
+  }
+}
